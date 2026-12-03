@@ -897,6 +897,9 @@
             <mxPoint x="1821" y="1290" as="targetPoint" />
           </mxGeometry>
         </mxCell>
+        <mxCell id="AiWuntbHeb1PAs3292f5-234" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 30px;&quot;&gt;$$Z$$&lt;/span&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="1470" y="1850" width="30" height="30" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
