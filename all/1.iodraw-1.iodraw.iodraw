@@ -758,7 +758,7 @@
           <mxGeometry x="2590" y="1425" width="450" height="75" as="geometry" />
         </mxCell>
         <mxCell id="AiWuntbHeb1PAs3292f5-197" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 30px;&quot;&gt;$$F_{B,d}=[F_{x,d},0,F_{z,d}]^T$$&lt;/span&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="2350" y="1710" width="320" height="37" as="geometry" />
+          <mxGeometry x="2655" y="1513" width="320" height="37" as="geometry" />
         </mxCell>
         <mxCell id="AiWuntbHeb1PAs3292f5-198" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 30px;&quot;&gt;$$w_d=[F_{B,d}^T,\tau_d^T]^T\in\mathbb{R}^6$$&lt;/span&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="2710" y="1840" width="300" height="37" as="geometry" />
