@@ -509,7 +509,7 @@
         </mxCell>
         <mxCell id="AiWuntbHeb1PAs3292f5-7" value="" style="endArrow=classic;html=1;rounded=0;fontStyle=1;dashed=1;" edge="1" parent="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="1770" y="1700" as="sourcePoint" />
+            <mxPoint x="1750" y="1720" as="sourcePoint" />
             <mxPoint x="350" y="1156" as="targetPoint" />
             <Array as="points">
               <mxPoint x="2520" y="1720" />
