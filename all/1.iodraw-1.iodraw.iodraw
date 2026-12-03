@@ -781,8 +781,8 @@
         <mxCell id="AiWuntbHeb1PAs3292f5-205" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 30px;&quot;&gt;$$e_{\mathrm{inst}}=p_{\mathrm{inst}}-p_d$$&lt;/span&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="3350" y="1860" width="240" height="50" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-206" value="&lt;div&gt;Finite actuators&lt;/div&gt;&lt;div&gt;Five wing inputs&lt;/div&gt;&lt;div&gt;Lag, amplitude&lt;/div&gt;&lt;div&gt;and rate limits&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="1150" y="1553" width="60" height="30" as="geometry" />
+        <mxCell id="AiWuntbHeb1PAs3292f5-206" value="&lt;div style=&quot;font-size: 35px;&quot;&gt;&lt;font style=&quot;font-size: 35px;&quot; face=&quot;Times New Roman&quot;&gt;Finite actuators&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;font-size: 35px;&quot;&gt;&lt;font style=&quot;font-size: 35px;&quot; face=&quot;NM9r1IWa_F45zl0hAia9&quot;&gt;Five wing inputs&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;font-size: 35px;&quot;&gt;&lt;font style=&quot;font-size: 35px;&quot; face=&quot;NM9r1IWa_F45zl0hAia9&quot;&gt;Lag, amplitude&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;font-size: 35px;&quot;&gt;&lt;font style=&quot;font-size: 35px;&quot; face=&quot;NM9r1IWa_F45zl0hAia9&quot;&gt;and rate limits&lt;/font&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="920" y="1460" width="290" height="240" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
