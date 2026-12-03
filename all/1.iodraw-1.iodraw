@@ -549,6 +549,9 @@
             <mxPoint x="850.33" y="901.5" as="targetPoint" />
           </mxGeometry>
         </mxCell>
+        <mxCell id="AiWuntbHeb1PAs3292f5-5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="IfgVCbRXJ3AtTWmTv2Kv-15" target="IfgVCbRXJ3AtTWmTv2Kv-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="IfgVCbRXJ3AtTWmTv2Kv-15" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 35px;&quot;&gt;$$K_s,\quad \rho$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
           <mxGeometry x="730" y="812" width="60" height="30" as="geometry" />
         </mxCell>
