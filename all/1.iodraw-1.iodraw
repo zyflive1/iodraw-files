@@ -573,6 +573,9 @@
             <mxPoint x="451" y="930" as="targetPoint" />
           </mxGeometry>
         </mxCell>
+        <mxCell id="AiWuntbHeb1PAs3292f5-6" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 30px;&quot;&gt;$$K_s,\quad \rho$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="900" y="860" width="60" height="30" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
