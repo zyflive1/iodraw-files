@@ -1,25 +1,25 @@
 <mxfile host="www.iodraw.com" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0" version="24.7.17">
   <diagram name="第 1 页" id="_si_izVG1iBQ94a35ftU">
-    <mxGraphModel dx="3890" dy="2509" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2336" pageHeight="1654" math="1" shadow="0">
+    <mxGraphModel dx="5444" dy="3364" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2336" pageHeight="1654" math="1" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="AiWuntbHeb1PAs3292f5-134" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-134" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="2320" y="873" width="270" height="140" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-129" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-129" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="1987" y="870" width="290" height="160" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-128" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-128" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="1670" y="870" width="270" height="140" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-101" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-101" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="1210" y="1046" width="270" height="140" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-100" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-100" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="1348" y="870" width="270" height="140" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-84" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-84" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="720" y="870" width="270" height="140" as="geometry" />
         </mxCell>
         <mxCell id="IfgVCbRXJ3AtTWmTv2Kv-21" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
@@ -469,7 +469,7 @@
           <mxGeometry x="228.95" y="936" width="452.11" height="77" as="geometry" />
         </mxCell>
         <mxCell id="IfgVCbRXJ3AtTWmTv2Kv-12" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 30px;&quot;&gt;$$\epsilon_{1,j}=\operatorname{artanh}\left(\frac{e_{1,j}}{\rho_j}\right)$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
-          <mxGeometry x="324" y="1076" width="287" height="55" as="geometry" />
+          <mxGeometry x="311.5" y="1080.5" width="287" height="55" as="geometry" />
         </mxCell>
         <mxCell id="IfgVCbRXJ3AtTWmTv2Kv-13" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 30px;&quot;&gt;$$\left\{k_i,t_{d,i},t_{c,i}\right\},\ \bar{\delta}_f$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
           <mxGeometry x="325.5" y="839" width="259" height="50" as="geometry" />
@@ -498,30 +498,31 @@
         <mxCell id="IfgVCbRXJ3AtTWmTv2Kv-19" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 30px;&quot;&gt;$$K_a=K_p-\bar{\delta}_f$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
           <mxGeometry x="395" y="1180" width="200" height="40" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-3" value="" style="endArrow=classic;html=1;rounded=0;fontStyle=1;entryX=0.491;entryY=0.004;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" target="IfgVCbRXJ3AtTWmTv2Kv-9" edge="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-3" value="" style="endArrow=classic;html=1;rounded=0;fontStyle=1;entryX=0.491;entryY=0.004;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" target="IfgVCbRXJ3AtTWmTv2Kv-9">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="451" y="900" as="sourcePoint" />
             <mxPoint x="451" y="930" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-6" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 30px;&quot;&gt;$$K_s$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-6" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 30px;&quot;&gt;$$K_s$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="381" y="903" width="60" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-7" value="" style="endArrow=classic;html=1;rounded=0;fontStyle=1;dashed=1;" parent="1" edge="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-7" value="" style="endArrow=classic;html=1;rounded=0;fontStyle=1;dashed=1;" edge="1" parent="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="1080" y="1350" as="sourcePoint" />
+            <mxPoint x="1200" y="1700" as="sourcePoint" />
             <mxPoint x="350" y="1156" as="targetPoint" />
             <Array as="points">
-              <mxPoint x="1240" y="1350" />
-              <mxPoint x="1240" y="1240" />
+              <mxPoint x="1200" y="1720" />
+              <mxPoint x="2520" y="1720" />
+              <mxPoint x="2520" y="1250" />
               <mxPoint x="350" y="1240" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-8" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 30px;&quot;&gt;$$p$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-8" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 30px;&quot;&gt;$$p$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="290.25" y="1190" width="50" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-9" value="" style="endArrow=classic;html=1;rounded=0;fontStyle=1;entryX=0.556;entryY=1.002;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" target="AiWuntbHeb1PAs3292f5-101" edge="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-9" value="" style="endArrow=classic;html=1;rounded=0;fontStyle=1;entryX=0.556;entryY=1.002;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" target="AiWuntbHeb1PAs3292f5-101">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="690.12" y="1070" as="sourcePoint" />
             <mxPoint x="1360" y="1210" as="targetPoint" />
@@ -531,7 +532,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-10" value="" style="endArrow=classic;html=1;rounded=0;fontStyle=1;entryX=-0.002;entryY=0.645;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" target="AiWuntbHeb1PAs3292f5-84" edge="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-10" value="" style="endArrow=classic;html=1;rounded=0;fontStyle=1;entryX=-0.002;entryY=0.645;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" target="AiWuntbHeb1PAs3292f5-84">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="670" y="1070" as="sourcePoint" />
             <mxPoint x="740" y="1040" as="targetPoint" />
@@ -541,356 +542,335 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-45" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;shadow=1;" parent="1" vertex="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-45" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;shadow=1;" vertex="1" parent="1">
           <mxGeometry x="2336" y="128.5" width="560" height="270" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-48" value="&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;&lt;b&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 35px;&quot;&gt;Position-Loop Controller&lt;/font&gt;&lt;/b&gt;&lt;/code&gt;&lt;/pre&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-48" value="&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;&lt;b&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 35px;&quot;&gt;Position-Loop Controller&lt;/font&gt;&lt;/b&gt;&lt;/code&gt;&lt;/pre&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="927" y="610" width="447" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-49" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 30px;&quot;&gt;$$\alpha_1$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-49" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 30px;&quot;&gt;$$\alpha_1$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="836.1200000000001" y="969" width="37.75" height="38" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-58" value="" style="endArrow=classic;html=1;rounded=0;fontStyle=1" parent="1" edge="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-58" value="" style="endArrow=classic;html=1;rounded=0;fontStyle=1" edge="1" parent="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="1299" y="937.77" as="sourcePoint" />
             <mxPoint x="1350" y="938" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-59" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 30px;&quot;&gt;$$\alpha_{1c}$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-59" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 30px;&quot;&gt;$$\alpha_{1c}$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="1302" y="897.5" width="43" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-63" value="&lt;div style=&quot;font-size: 35px;&quot;&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 35px;&quot;&gt;Virtual Force&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;font-size: 35px;&quot;&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 35px;&quot;&gt;Control Law&lt;/font&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-63" value="&lt;div style=&quot;font-size: 35px;&quot;&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 35px;&quot;&gt;Virtual Force&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;font-size: 35px;&quot;&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 35px;&quot;&gt;Control Law&lt;/font&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="1374" y="874" width="218" height="100" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-64" value="&lt;font style=&quot;font-size: 30px;&quot; face=&quot;Times New Roman&quot;&gt;$$\mu_d$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" parent="1" vertex="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-64" value="&lt;font style=&quot;font-size: 30px;&quot; face=&quot;Times New Roman&quot;&gt;$$\mu_d$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" vertex="1" parent="1">
           <mxGeometry x="1455" y="969" width="56" height="40" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-65" value="" style="endArrow=classic;html=1;rounded=0;fontStyle=1" parent="1" edge="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-65" value="" style="endArrow=classic;html=1;rounded=0;fontStyle=1" edge="1" parent="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="1618" y="939.7" as="sourcePoint" />
             <mxPoint x="1670" y="940" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-66" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-66" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="800" y="1031" width="320" height="170" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-67" value="&lt;font style=&quot;font-size: 35px;&quot; face=&quot;Times New Roman&quot;&gt;Command-Filter Compensation&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" parent="1" vertex="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-67" value="&lt;font style=&quot;font-size: 35px;&quot; face=&quot;Times New Roman&quot;&gt;Command-Filter Compensation&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" vertex="1" parent="1">
           <mxGeometry x="830" y="1031" width="260" height="84" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-70" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 30px;&quot;&gt;$$\chi_1=\alpha_{1c}-\alpha_1$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-70" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 30px;&quot;&gt;$$\chi_1=\alpha_{1c}-\alpha_1$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="860" y="1162" width="200" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-71" value="&lt;font style=&quot;font-size: 30px;&quot; face=&quot;Times New Roman&quot;&gt;$$\dot{\zeta}_1=-R_1K_1\zeta_1+R_1\chi_1$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" parent="1" vertex="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-71" value="&lt;font style=&quot;font-size: 30px;&quot; face=&quot;Times New Roman&quot;&gt;$$\dot{\zeta}_1=-R_1K_1\zeta_1+R_1\chi_1$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" vertex="1" parent="1">
           <mxGeometry x="805.5" y="1121" width="309" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-75" value="&lt;font style=&quot;font-size: 35px;&quot; face=&quot;Times New Roman&quot;&gt;Compensated Error&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" parent="1" vertex="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-75" value="&lt;font style=&quot;font-size: 35px;&quot; face=&quot;Times New Roman&quot;&gt;Compensated Error&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" vertex="1" parent="1">
           <mxGeometry x="1240" y="1047.5" width="209" height="87" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-78" value="&lt;font style=&quot;font-size: 30px;&quot; face=&quot;Times New Roman&quot;&gt;$$\zeta_1$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" parent="1" vertex="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-78" value="&lt;font style=&quot;font-size: 30px;&quot; face=&quot;Times New Roman&quot;&gt;$$\zeta_1$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" vertex="1" parent="1">
           <mxGeometry x="1160" y="1091" width="32.5" height="24" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-81" value="&lt;font style=&quot;font-size: 30px;&quot; face=&quot;Times New Roman&quot;&gt;$$\bar{\epsilon}_1=\epsilon_1-\zeta_1$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=15;" parent="1" vertex="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-81" value="&lt;font style=&quot;font-size: 30px;&quot; face=&quot;Times New Roman&quot;&gt;$$\bar{\epsilon}_1=\epsilon_1-\zeta_1$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=15;" vertex="1" parent="1">
           <mxGeometry x="1251.5" y="1140" width="187" height="25" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-82" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 30px;&quot;&gt;$$\bar{\epsilon}_1$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-82" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 30px;&quot;&gt;$$\bar{\epsilon}_1$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="1431.5" y="1013" width="27" height="27" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-83" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 30px;&quot;&gt;$$\mu_d$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-83" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 30px;&quot;&gt;$$\mu_d$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="1626" y="906.5" width="30" height="20" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-86" value="&lt;div style=&quot;font-size: 35px;&quot;&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 35px;&quot;&gt;Virtual Velocity&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;font-size: 35px;&quot;&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 35px;&quot;&gt;Control Law&lt;/font&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-86" value="&lt;div style=&quot;font-size: 35px;&quot;&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 35px;&quot;&gt;Virtual Velocity&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;font-size: 35px;&quot;&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 35px;&quot;&gt;Control Law&lt;/font&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="725" y="880" width="260" height="90" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-90" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-90" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="1029" y="870" width="270" height="140" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-92" value="&lt;div style=&quot;font-size: 35px;&quot;&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;First-Order&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;font-size: 35px;&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;Command Filter&lt;/font&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-92" value="&lt;div style=&quot;font-size: 35px;&quot;&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;First-Order&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;font-size: 35px;&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;Command Filter&lt;/font&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="1034" y="880" width="260" height="90" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-93" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 30px;&quot;&gt;$$\epsilon_1$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-93" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 30px;&quot;&gt;$$\epsilon_1$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="910" y="440" width="30" height="100" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-94" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 30px;&quot;&gt;$$\epsilon_1$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-94" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 30px;&quot;&gt;$$\epsilon_1$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="681.06" y="928" width="30" height="20" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-95" value="&lt;font style=&quot;font-size: 30px;&quot; face=&quot;Times New Roman&quot;&gt;$$\alpha_{1c}$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" parent="1" vertex="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-95" value="&lt;font style=&quot;font-size: 30px;&quot; face=&quot;Times New Roman&quot;&gt;$$\alpha_{1c}$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" vertex="1" parent="1">
           <mxGeometry x="1144" y="973" width="40" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-97" value="" style="endArrow=classic;html=1;rounded=0;fontStyle=1;entryX=0.662;entryY=-0.001;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.277;exitY=1.066;exitDx=0;exitDy=0;exitPerimeter=0;" parent="1" source="AiWuntbHeb1PAs3292f5-99" target="AiWuntbHeb1PAs3292f5-67" edge="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-97" value="" style="endArrow=classic;html=1;rounded=0;fontStyle=1;entryX=0.662;entryY=-0.001;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.277;exitY=1.066;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="AiWuntbHeb1PAs3292f5-99" target="AiWuntbHeb1PAs3292f5-67">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="1001" y="945" as="sourcePoint" />
             <mxPoint x="1000" y="1030" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-98" value="" style="endArrow=classic;html=1;rounded=0;fontStyle=1;exitX=0.999;exitY=0.536;exitDx=0;exitDy=0;exitPerimeter=0;" parent="1" source="AiWuntbHeb1PAs3292f5-84" edge="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-98" value="" style="endArrow=classic;html=1;rounded=0;fontStyle=1;exitX=0.999;exitY=0.536;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="AiWuntbHeb1PAs3292f5-84">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="999" y="945" as="sourcePoint" />
             <mxPoint x="1029" y="945" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-99" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 30px;&quot;&gt;$$\alpha_1$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-99" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 30px;&quot;&gt;$$\alpha_1$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="991.25" y="905" width="37.75" height="38" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-102" value="" style="endArrow=classic;html=1;rounded=0;fontStyle=1;entryX=-0.002;entryY=0.534;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" target="AiWuntbHeb1PAs3292f5-101" edge="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-102" value="" style="endArrow=classic;html=1;rounded=0;fontStyle=1;entryX=-0.002;entryY=0.534;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" target="AiWuntbHeb1PAs3292f5-101">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="1120" y="1121" as="sourcePoint" />
             <mxPoint x="1180" y="1121" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-103" value="" style="endArrow=classic;html=1;rounded=0;fontStyle=1;exitX=0.861;exitY=-0.03;exitDx=0;exitDy=0;exitPerimeter=0;" parent="1" edge="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-103" value="" style="endArrow=classic;html=1;rounded=0;fontStyle=1;exitX=0.861;exitY=-0.03;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="1419.949" y="1045.8899999999999" as="sourcePoint" />
             <mxPoint x="1420" y="1010" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-104" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 30px;&quot;&gt;$$\epsilon_1$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-104" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 30px;&quot;&gt;$$\epsilon_1$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="1318" y="1200" width="30" height="20" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-107" value="&lt;div style=&quot;font-size: 35px;&quot;&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 35px;&quot;&gt;Force Attitude&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;font-size: 35px;&quot;&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 35px;&quot;&gt;Matching&lt;/font&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-107" value="&lt;div style=&quot;font-size: 35px;&quot;&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 35px;&quot;&gt;Force Attitude&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;font-size: 35px;&quot;&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 35px;&quot;&gt;Matching&lt;/font&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="1690" y="874" width="230" height="102.5" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-109" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 30px;&quot;&gt;$$\psi_d\left(\mathrm{or}\ h_d\right)$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-109" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 30px;&quot;&gt;$$\psi_d\left(\mathrm{or}\ h_d\right)$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="1690" y="820" width="132" height="47" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-111" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 30px;&quot;&gt;$$q_d$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-111" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 30px;&quot;&gt;$$q_d$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="1830" y="967.5" width="35" height="35.5" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-117" value="&lt;div style=&quot;font-size: 35px;&quot;&gt;&lt;font style=&quot;font-size: 35px;&quot; face=&quot;Times New Roman&quot;&gt;Quaternion Attitude&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;font-size: 35px;&quot;&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 35px;&quot;&gt;Law and Filter&lt;/font&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" parent="1" vertex="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-117" value="&lt;div style=&quot;font-size: 35px;&quot;&gt;&lt;font style=&quot;font-size: 35px;&quot; face=&quot;Times New Roman&quot;&gt;Quaternion Attitude&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;font-size: 35px;&quot;&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 35px;&quot;&gt;Law and Filter&lt;/font&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" vertex="1" parent="1">
           <mxGeometry x="1987" y="880" width="290" height="100" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-118" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 30px;&quot;&gt;$$q_e=q_d^{-1}\otimes q$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-118" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 30px;&quot;&gt;$$q_e=q_d^{-1}\otimes q$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="2017" y="974" width="170" height="45.5" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-121" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 30px;&quot;&gt;$$\Omega_d$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-121" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 30px;&quot;&gt;$$\Omega_d$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="2219" y="985.5" width="40" height="31" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-122" value="&lt;div style=&quot;font-size: 35px;&quot;&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 35px;&quot;&gt;Torque&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;font-size: 35px;&quot;&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 35px;&quot;&gt;Control Law&lt;/font&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-122" value="&lt;div style=&quot;font-size: 35px;&quot;&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 35px;&quot;&gt;Torque&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;font-size: 35px;&quot;&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 35px;&quot;&gt;Control Law&lt;/font&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="2350" y="881.5" width="210" height="97" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-126" value="&lt;pre dir=&quot;ltr&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 22px;&quot;&gt;&lt;b&gt;Force-Attitude Controller&lt;/b&gt;&lt;/span&gt;&lt;/font&gt;&lt;/pre&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-126" value="&lt;pre dir=&quot;ltr&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 22px;&quot;&gt;&lt;b&gt;Force-Attitude Controller&lt;/b&gt;&lt;/span&gt;&lt;/font&gt;&lt;/pre&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="2160" y="500" width="60" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-127" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 30px;&quot;&gt;$$\tau_d$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-127" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 30px;&quot;&gt;$$\tau_d$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="2440" y="973.25" width="30" height="24" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-130" value="&lt;font style=&quot;font-size: 30px;&quot;&gt;$$F_{B,d}$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-130" value="&lt;font style=&quot;font-size: 30px;&quot;&gt;$$F_{B,d}$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="1730" y="967.5" width="62" height="35.5" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-131" value="" style="endArrow=classic;html=1;rounded=0;fontStyle=1;entryX=-0.001;entryY=0.631;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" target="AiWuntbHeb1PAs3292f5-117" edge="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-131" value="" style="endArrow=classic;html=1;rounded=0;fontStyle=1;entryX=-0.001;entryY=0.631;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" target="AiWuntbHeb1PAs3292f5-117">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="1940" y="943" as="sourcePoint" />
             <mxPoint x="1970" y="943" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-132" value="&lt;font style=&quot;font-size: 30px;&quot; face=&quot;Times New Roman&quot;&gt;$$q_d$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" parent="1" vertex="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-132" value="&lt;font style=&quot;font-size: 30px;&quot; face=&quot;Times New Roman&quot;&gt;$$q_d$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" vertex="1" parent="1">
           <mxGeometry x="1945" y="905" width="30" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-133" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 30px;&quot;&gt;$$\Omega_r$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-133" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 30px;&quot;&gt;$$\Omega_r$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="1945" y="952" width="40" height="31" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-136" value="" style="endArrow=classic;html=1;rounded=0;fontStyle=1;entryX=-0.002;entryY=0.517;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" target="AiWuntbHeb1PAs3292f5-134" edge="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-136" value="" style="endArrow=classic;html=1;rounded=0;fontStyle=1;entryX=-0.002;entryY=0.517;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" target="AiWuntbHeb1PAs3292f5-134">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="2277" y="945.4" as="sourcePoint" />
             <mxPoint x="2307" y="945.4" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-137" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 30px;&quot;&gt;$$\Omega_d$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-137" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 30px;&quot;&gt;$$\Omega_d$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="2277" y="952" width="40" height="31" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-138" value="&lt;font style=&quot;font-size: 30px;&quot; face=&quot;Times New Roman&quot;&gt;$$q_e$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" parent="1" vertex="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-138" value="&lt;font style=&quot;font-size: 30px;&quot; face=&quot;Times New Roman&quot;&gt;$$q_e$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" vertex="1" parent="1">
           <mxGeometry x="2282" y="905" width="30" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-140" value="" style="endArrow=classic;html=1;rounded=0;fontStyle=1" parent="1" edge="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-140" value="" style="endArrow=classic;html=1;rounded=0;fontStyle=1" edge="1" parent="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="1830" y="830" as="sourcePoint" />
             <mxPoint x="1830" y="870" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-141" value="&amp;nbsp;&amp;nbsp;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" parent="1" vertex="1">
-          <mxGeometry x="2280" y="1470" width="660" height="418.5" as="geometry" />
+        <mxCell id="AiWuntbHeb1PAs3292f5-141" value="&amp;nbsp;&amp;nbsp;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="2750" y="752" width="660" height="418.5" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-142" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="2350" y="1560" width="200" height="70" as="geometry" />
+        <mxCell id="AiWuntbHeb1PAs3292f5-179" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="240" y="1280" width="580" height="180" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-143" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="2626" y="1550" width="144" height="90" as="geometry" />
+        <mxCell id="AiWuntbHeb1PAs3292f5-180" value="&lt;div style=&quot;font-size: 35px;&quot;&gt;&lt;font style=&quot;font-size: 35px;&quot; face=&quot;Times New Roman&quot;&gt;Wingbeat-resolved phybsical plant&amp;nbsp;&lt;/font&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;&lt;font style=&quot;font-size: 35px;&quot; face=&quot;Times New Roman&quot;&gt;Instantaneous aerodynamic loads&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="250" y="1295" width="550" height="105" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-144" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="2290" y="1668.5" width="170" height="91.5" as="geometry" />
+        <mxCell id="AiWuntbHeb1PAs3292f5-182" value="&lt;font style=&quot;font-size: 30px;&quot; face=&quot;Times New Roman&quot;&gt;$$X_{\mathrm{inst}}=(p_{\mathrm{inst}},v_{\mathrm{inst}},q_{\mathrm{inst}},\Omega_{\mathrm{inst}})$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="332.5" y="1393" width="386.06" height="50" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-145" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="2510" y="1672" width="120" height="78" as="geometry" />
+        <mxCell id="AiWuntbHeb1PAs3292f5-183" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="855" y="1291" width="410" height="152" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-146" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="2680" y="1673" width="140" height="77" as="geometry" />
+        <mxCell id="AiWuntbHeb1PAs3292f5-185" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 30px;&quot;&gt;$$e_1=p-p_d$$&lt;/span&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="332.5" y="1016.5" width="210" height="50" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-147" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 16px;&quot;&gt;Wrench Assembly&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
-          <mxGeometry x="2330" y="1683.5" width="90" height="30" as="geometry" />
+        <mxCell id="AiWuntbHeb1PAs3292f5-186" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="935" y="1509" width="580" height="190" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-148" value="&lt;pre style=&quot;font-size: 22px;&quot; dir=&quot;ltr&quot;&gt;&lt;b style=&quot;&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;&lt;font style=&quot;font-size: 22px;&quot;&gt;Realization &lt;/font&gt;&lt;span style=&quot;&quot;&gt;and Validation&lt;/span&gt;&lt;/font&gt;&lt;/b&gt;&lt;/pre&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
-          <mxGeometry x="2570" y="1473" width="60" height="30" as="geometry" />
+        <mxCell id="AiWuntbHeb1PAs3292f5-187" value="&lt;div style=&quot;&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 35px;&quot;&gt;Corrected feedback&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="1088" y="1508" width="285" height="51" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-149" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;$$w_d=[F_{x,d},F_{z,d},\tau_d^T]^T$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
-          <mxGeometry x="2361" y="1737" width="30" height="10" as="geometry" />
+        <mxCell id="AiWuntbHeb1PAs3292f5-188" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 30px;&quot;&gt;$$e_{\mathrm{inst}}=p_{\mathrm{inst}}-p_d$$&lt;/span&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="459" y="1608" width="240" height="50" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-150" value="" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.474;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" target="AiWuntbHeb1PAs3292f5-145" edge="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-189" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1322" y="1272" width="299" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="AiWuntbHeb1PAs3292f5-190" value="&lt;div style=&quot;font-size: 35px;&quot;&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;Sampled allocation&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;font-size: 35px;&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;and command hold&lt;/font&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="1319.75" y="1282" width="303.5" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="AiWuntbHeb1PAs3292f5-191" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 30px;&quot;&gt;$$h_c=\frac{1}{1680}\,\mathrm{s}$$&lt;/span&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="1363.97" y="1385" width="217.03" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="AiWuntbHeb1PAs3292f5-192" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1641" y="1291" width="380" height="142" as="geometry" />
+        </mxCell>
+        <mxCell id="AiWuntbHeb1PAs3292f5-193" value="&lt;div style=&quot;font-size: 35px;&quot;&gt;&lt;div&gt;&lt;font face=&quot;Times New Roman&quot;&gt;Coordinate&amp;nbsp;&lt;/font&gt;&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; background-color: initial;&quot;&gt;compensation&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;Times New Roman&quot;&gt;Physical mean request&lt;/font&gt;&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="1665" y="1306" width="338" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="AiWuntbHeb1PAs3292f5-195" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="2061" y="1262" width="380" height="240" as="geometry" />
+        </mxCell>
+        <mxCell id="AiWuntbHeb1PAs3292f5-196" value="&lt;div style=&quot;&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 35px;&quot;&gt;Virtual wrench assembly&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="2030" y="1265" width="450" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="AiWuntbHeb1PAs3292f5-197" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 30px;&quot;&gt;$$F_{B,d}=[F_{x,d},0,F_{z,d}]^T$$&lt;/span&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="2096" y="1365" width="320" height="37" as="geometry" />
+        </mxCell>
+        <mxCell id="AiWuntbHeb1PAs3292f5-198" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 30px;&quot;&gt;$$w_d=[F_{B,d}^T,\tau_d^T]^T\in\mathbb{R}^6$$&lt;/span&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="2106" y="1442" width="300" height="37" as="geometry" />
+        </mxCell>
+        <mxCell id="AiWuntbHeb1PAs3292f5-199" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="320" y="1519" width="390" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="AiWuntbHeb1PAs3292f5-200" value="&lt;div style=&quot;&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 35px;&quot;&gt;Physical constraint check&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="330" y="1529" width="370" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="AiWuntbHeb1PAs3292f5-201" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 30px;&quot;&gt;$$|e_{\mathrm{inst},j}|&amp;lt;K_{p,j}$$&lt;/span&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="412" y="1639" width="210" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="AiWuntbHeb1PAs3292f5-202" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 30px;&quot;&gt;$$p=p_{\mathrm{inst}}-C(\xi_f)$$&lt;/span&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="943" y="1569" width="240" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="AiWuntbHeb1PAs3292f5-203" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 30px;&quot;&gt;$$e_{\mathrm{inst}}=p_{\mathrm{inst}}-p_d$$&lt;/span&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="397" y="1584" width="240" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="AiWuntbHeb1PAs3292f5-204" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 30px;&quot;&gt;$$q=q_{\mathrm{inst}}\otimes q_f^{-1}$$&lt;/span&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="946" y="1639" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="AiWuntbHeb1PAs3292f5-205" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 30px;&quot;&gt;$$v=v_{\mathrm{inst}}-\frac{\mathrm{d}C(\xi_f)}{\mathrm{d}t}$$&lt;/span&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="1245" y="1559" width="240" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="AiWuntbHeb1PAs3292f5-206" value="&lt;div style=&quot;font-size: 35px;&quot;&gt;&lt;font style=&quot;font-size: 35px;&quot; face=&quot;Times New Roman&quot;&gt;Finite actuators&amp;nbsp;&lt;/font&gt;&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; background-color: initial;&quot;&gt;Five wing inputs&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; background-color: initial;&quot;&gt;Lag, amplitude&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; background-color: initial;&quot;&gt;and rate limits&lt;/span&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="870" y="1303" width="380" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="AiWuntbHeb1PAs3292f5-208" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 30px;&quot;&gt;$$\Omega=R_f(\Omega_{\mathrm{inst}}-\Omega_f)$$&lt;/span&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="1255" y="1639" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="AiWuntbHeb1PAs3292f5-210" value="" style="endArrow=classic;html=1;rounded=0;fontStyle=1;exitX=0.002;exitY=0.586;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="AiWuntbHeb1PAs3292f5-183">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="2460" y="1709" as="sourcePoint" />
-            <mxPoint x="2500" y="1710" as="targetPoint" />
+            <mxPoint x="850" y="1380" as="sourcePoint" />
+            <mxPoint x="820" y="1380" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-151" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;$$w_d$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
-          <mxGeometry x="2486" y="1690" width="10" height="10" as="geometry" />
+        <mxCell id="AiWuntbHeb1PAs3292f5-211" value="$$d_F,d_\tau$$&lt;br&gt;$$u_a$$&lt;br&gt;$$u_{\mathrm{cmd}}$$&lt;br&gt;$$w_d$$&lt;br&gt;$$Z$$&lt;br&gt;&amp;nbsp;&lt;br&gt;$$p_{\mathrm{inst}}$$" style="text;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="819" y="1840" width="160" height="120" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-152" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 16px;&quot;&gt;Averaged Realization&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
-          <mxGeometry x="2514" y="1684.25" width="112" height="19.5" as="geometry" />
+        <mxCell id="AiWuntbHeb1PAs3292f5-212" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 30px;&quot;&gt;$$u_{\mathrm{cmd}}$$&lt;/span&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="1269" y="1337" width="50" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-153" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;$$u_a=\Gamma(X,w_d)$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
-          <mxGeometry x="2551" y="1719" width="40" height="20" as="geometry" />
+        <mxCell id="AiWuntbHeb1PAs3292f5-213" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 30px;&quot;&gt;$$u_a$$&lt;/span&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="819" y="1347" width="40" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-154" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;$$u_a$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
-          <mxGeometry x="2650" y="1687.5" width="30" height="10" as="geometry" />
+        <mxCell id="AiWuntbHeb1PAs3292f5-214" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 30px;&quot;&gt;$$p$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="1110" y="1880" width="50" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-155" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" edge="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-215" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 30px;&quot;&gt;$$w_d$$&lt;/span&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="2021" y="1331" width="39" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="AiWuntbHeb1PAs3292f5-216" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.008;exitY=0.935;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="AiWuntbHeb1PAs3292f5-190">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="2630" y="1709" as="sourcePoint" />
-            <mxPoint x="2680" y="1709" as="targetPoint" />
+            <mxPoint x="1300" y="1380" as="sourcePoint" />
+            <mxPoint x="1264.5" y="1380" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-156" value="" style="endArrow=classic;html=1;rounded=0;fontStyle=1" parent="1" edge="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-217" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="2569" y="1900" as="sourcePoint" />
-            <mxPoint x="2569.38" y="1750" as="targetPoint" />
+            <mxPoint x="1641" y="1361.88" as="sourcePoint" />
+            <mxPoint x="1621" y="1361.88" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-157" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;$$X$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
-          <mxGeometry x="2570" y="1763" width="20" height="10" as="geometry" />
-        </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-158" value="&lt;div style=&quot;font-size: 16px;&quot;&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 16px;&quot;&gt;Cycle-Averaged&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;font-size: 16px;&quot;&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 16px;&quot;&gt;FWMAV Dynamics&lt;/font&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
-          <mxGeometry x="2673" y="1682.75" width="155" height="26.5" as="geometry" />
-        </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-159" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;$$\dot{X}=\bar{f}(X,u_a)$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
-          <mxGeometry x="2735" y="1721.5" width="40" height="20" as="geometry" />
-        </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-160" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" edge="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-218" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="2804.74" y="1652" as="sourcePoint" />
-            <mxPoint x="2804.74" y="1672" as="targetPoint" />
+            <mxPoint x="2061" y="1369.7" as="sourcePoint" />
+            <mxPoint x="2021" y="1369.7" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-161" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;$$d_F,\quad d_\tau$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
-          <mxGeometry x="2800" y="1634" width="10" height="4" as="geometry" />
-        </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-162" value="" style="endArrow=classic;html=1;rounded=0;fontStyle=1" parent="1" edge="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-219" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="2820" y="1709.25" as="sourcePoint" />
-            <mxPoint x="2870" y="1709.25" as="targetPoint" />
+            <mxPoint x="436.97" y="1459" as="sourcePoint" />
+            <mxPoint x="437.97" y="1519" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-163" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;$$X=(p,v,q,\Omega)$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
-          <mxGeometry x="2857" y="1684" width="55" height="17" as="geometry" />
+        <mxCell id="AiWuntbHeb1PAs3292f5-220" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 30px;&quot;&gt;$$p_{\mathrm{inst}}$$&lt;/span&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="381" y="1479" width="50" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-164" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 16px;&quot;&gt;Wingbeat-Resolved Validation&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
-          <mxGeometry x="2361" y="1575" width="172.5" height="15" as="geometry" />
-        </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-165" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;$$F_a(X,u_a,\vartheta_f),\quad \tau_a(\cdot)$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
-          <mxGeometry x="2428" y="1600" width="60" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-166" value="" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;dashed=1;fontStyle=1" parent="1" edge="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-222" value="" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.582;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" target="AiWuntbHeb1PAs3292f5-186">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="2460" y="1510" as="sourcePoint" />
-            <mxPoint x="2460" y="1560" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-167" value="$$\vartheta_f$$" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=16;" parent="1" vertex="1">
-          <mxGeometry x="2420" y="1535" width="30" height="11" as="geometry" />
-        </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-168" value="" style="endArrow=classic;html=1;rounded=0;dashed=1;fontStyle=1" parent="1" edge="1">
-          <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="2470" y="1900" as="sourcePoint" />
-            <mxPoint x="2469.7" y="1629" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-169" value="$$X$$" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" parent="1" vertex="1">
-          <mxGeometry x="2440" y="1643" width="20" height="10" as="geometry" />
-        </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-170" value="" style="endArrow=classic;html=1;rounded=0;entryX=1;entryY=1;entryDx=0;entryDy=0;dashed=1;fontStyle=1" parent="1" edge="1">
-          <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="2650" y="1709" as="sourcePoint" />
-            <mxPoint x="2500" y="1629" as="targetPoint" />
+            <mxPoint x="438" y="1490" as="sourcePoint" />
+            <mxPoint x="900" y="1620" as="targetPoint" />
             <Array as="points">
-              <mxPoint x="2650" y="1649" />
-              <mxPoint x="2500" y="1649" />
+              <mxPoint x="738" y="1490" />
+              <mxPoint x="738" y="1620" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-171" value="$$u_a$$" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" parent="1" vertex="1">
-          <mxGeometry x="2506.5" y="1634" width="30" height="10" as="geometry" />
-        </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-172" value="" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontStyle=1" parent="1" target="AiWuntbHeb1PAs3292f5-143" edge="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-223" value="" style="endArrow=classic;html=1;rounded=0;dashed=1;entryX=0;entryY=0.114;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" target="AiWuntbHeb1PAs3292f5-186">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="2550" y="1594.7" as="sourcePoint" />
-            <mxPoint x="2620" y="1594.7" as="targetPoint" />
+            <mxPoint x="840" y="1380" as="sourcePoint" />
+            <mxPoint x="890" y="1530" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="840" y="1530" />
+            </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-173" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;$$p_{\mathrm{inst}}$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
-          <mxGeometry x="2580" y="1572" width="20" height="21" as="geometry" />
+        <mxCell id="AiWuntbHeb1PAs3292f5-224" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 30px;&quot;&gt;$$u_a$$&lt;/span&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="880" y="1499" width="40" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-174" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 16px;&quot;&gt;Instantaneous Audit&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
-          <mxGeometry x="2638" y="1560" width="122" height="30" as="geometry" />
+        <mxCell id="AiWuntbHeb1PAs3292f5-225" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 30px;&quot;&gt;$$X_{\mathrm{inst}}$$&lt;/span&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="830" y="1585" width="50" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-175" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;$$e_{\mathrm{inst}}=p_{\mathrm{inst}}-p_d$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
-          <mxGeometry x="2675" y="1597" width="45" height="10" as="geometry" />
+        <mxCell id="AiWuntbHeb1PAs3292f5-226" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 30px;&quot;&gt;$$d_F$$&lt;/span&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="274" y="1473" width="40" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-176" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;$$\left|e_{\mathrm{inst},j}\right|&amp;lt;K_{p,j}$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
-          <mxGeometry x="2672" y="1615" width="50" height="20" as="geometry" />
+        <mxCell id="AiWuntbHeb1PAs3292f5-227" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 30px;&quot;&gt;$$d_\tau$$&lt;/span&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="231.95" y="1473" width="40" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-177" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;$$K_p$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1" parent="1" vertex="1">
-          <mxGeometry x="2700" y="1523" width="24" height="10" as="geometry" />
-        </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-178" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;$$F_{B,d}$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
-          <mxGeometry x="2310" y="1643" width="10" height="7" as="geometry" />
-        </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-179" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="270" y="1350" width="580" height="180" as="geometry" />
-        </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-180" value="&lt;div style=&quot;font-size: 35px;&quot;&gt;&lt;font style=&quot;font-size: 35px;&quot; face=&quot;Times New Roman&quot;&gt;Wingbeat-resolved phybsical plant&amp;nbsp;&lt;/font&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;&lt;font style=&quot;font-size: 35px;&quot; face=&quot;Times New Roman&quot;&gt;Instantaneous aerodynamic loads&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
-          <mxGeometry x="280" y="1365" width="550" height="105" as="geometry" />
-        </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-182" value="&lt;font style=&quot;font-size: 30px;&quot; face=&quot;Times New Roman&quot;&gt;$$X_{\mathrm{inst}}=(p_{\mathrm{inst}},v_{\mathrm{inst}},q_{\mathrm{inst}},\Omega_{\mathrm{inst}})$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
-          <mxGeometry x="362.5" y="1463" width="386.06" height="50" as="geometry" />
-        </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-183" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="971.25" y="1360" width="410" height="152" as="geometry" />
-        </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-184" value="&lt;div style=&quot;font-size: 35px;&quot;&gt;&lt;div&gt;&lt;font style=&quot;font-size: 35px;&quot; face=&quot;Times New Roman&quot;&gt;Finite actuators&amp;nbsp;&lt;/font&gt;&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; background-color: initial;&quot;&gt;Five wing inputs&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; background-color: initial;&quot;&gt;Lag, amplitude&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; background-color: initial;&quot;&gt;and rate limits&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
-          <mxGeometry x="977.5" y="1381.5" width="397.5" height="109" as="geometry" />
-        </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-185" value="&lt;font style=&quot;font-size: 30px;&quot; face=&quot;Times New Roman&quot;&gt;$$X_{\mathrm{inst}}=(p_{\mathrm{inst}},v_{\mathrm{inst}},q_{\mathrm{inst}},\Omega_{\mathrm{inst}})$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
-          <mxGeometry x="760" y="1870" width="386.06" height="50" as="geometry" />
-        </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-186" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="1450" y="1654" width="580" height="180" as="geometry" />
-        </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-187" value="&lt;div style=&quot;font-size: 35px;&quot;&gt;&lt;font style=&quot;font-size: 35px;&quot; face=&quot;Times New Roman&quot;&gt;Wingbeat-resolved phybsical plant&amp;nbsp;&lt;/font&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;&lt;font style=&quot;font-size: 35px;&quot; face=&quot;Times New Roman&quot;&gt;Instantaneous aerodynamic loads&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
-          <mxGeometry x="1460" y="1669" width="550" height="105" as="geometry" />
-        </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-188" value="&lt;font style=&quot;font-size: 30px;&quot; face=&quot;Times New Roman&quot;&gt;$$X_{\mathrm{inst}}=(p_{\mathrm{inst}},v_{\mathrm{inst}},q_{\mathrm{inst}},\Omega_{\mathrm{inst}})$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
-          <mxGeometry x="1542.5" y="1767" width="386.06" height="50" as="geometry" />
-        </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-189" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="1471" y="1350" width="580" height="180" as="geometry" />
-        </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-190" value="&lt;div style=&quot;font-size: 35px;&quot;&gt;&lt;font style=&quot;font-size: 35px;&quot; face=&quot;Times New Roman&quot;&gt;Wingbeat-resolved phybsical plant&amp;nbsp;&lt;/font&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;&lt;font style=&quot;font-size: 35px;&quot; face=&quot;Times New Roman&quot;&gt;Instantaneous aerodynamic loads&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
-          <mxGeometry x="1481" y="1365" width="550" height="105" as="geometry" />
-        </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-191" value="&lt;font style=&quot;font-size: 30px;&quot; face=&quot;Times New Roman&quot;&gt;$$X_{\mathrm{inst}}=(p_{\mathrm{inst}},v_{\mathrm{inst}},q_{\mathrm{inst}},\Omega_{\mathrm{inst}})$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
-          <mxGeometry x="1563.5" y="1463" width="386.06" height="50" as="geometry" />
-        </mxCell>
-        <mxCell id="fBDykF3GDveT8BG9kDn0-1" value="" style="endArrow=classic;html=1;rounded=0;fontStyle=1" edge="1" parent="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-228" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="920" y="1310" as="sourcePoint" />
-            <mxPoint x="1040" y="1310.3400000000001" as="targetPoint" />
+            <mxPoint x="270" y="1535" as="sourcePoint" />
+            <mxPoint x="270" y="1460" as="targetPoint" />
           </mxGeometry>
         </mxCell>
       </root>
