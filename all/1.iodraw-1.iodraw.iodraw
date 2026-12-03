@@ -796,6 +796,12 @@
         <mxCell id="AiWuntbHeb1PAs3292f5-211" value="$$d_F,d_\tau$$&#xa;$$u_a$$&#xa;$$u_{\mathrm{cmd}}$$&#xa;$$w_d$$&#xa;$$Z$$&#xa;$$X_{\mathrm{inst}}$$&#xa;$$p_{\mathrm{inst}}$$" style="text;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="830" y="1840" width="160" height="120" as="geometry" />
         </mxCell>
+        <mxCell id="AiWuntbHeb1PAs3292f5-212" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 30px;&quot;&gt;$$p$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="910" y="1570" width="50" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="AiWuntbHeb1PAs3292f5-213" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 30px;&quot;&gt;$$p$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="780" y="1530" width="50" height="30" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
