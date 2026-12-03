@@ -833,7 +833,13 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="AiWuntbHeb1PAs3292f5-220" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 30px;&quot;&gt;$$p_{\mathrm{inst}}$$&lt;/span&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="890" y="1630" width="50" height="30" as="geometry" />
+          <mxGeometry x="381" y="1479" width="50" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="AiWuntbHeb1PAs3292f5-221" value="" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="570" y="1580" as="sourcePoint" />
+            <mxPoint x="620" y="1530" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
