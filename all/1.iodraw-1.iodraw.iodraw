@@ -767,7 +767,7 @@
           <mxGeometry x="320" y="1530" width="390" height="180" as="geometry" />
         </mxCell>
         <mxCell id="AiWuntbHeb1PAs3292f5-200" value="&lt;div style=&quot;&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 35px;&quot;&gt;Physical constraint check&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="332" y="1556" width="370" height="56" as="geometry" />
+          <mxGeometry x="330" y="1540" width="370" height="56" as="geometry" />
         </mxCell>
         <mxCell id="AiWuntbHeb1PAs3292f5-201" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 30px;&quot;&gt;$$|e_{\mathrm{inst},j}|&amp;lt;K_{p,j}$$&lt;/span&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="412" y="1650" width="210" height="50" as="geometry" />
@@ -776,7 +776,7 @@
           <mxGeometry x="3040" y="1710" width="240" height="50" as="geometry" />
         </mxCell>
         <mxCell id="AiWuntbHeb1PAs3292f5-203" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 30px;&quot;&gt;$$e_{\mathrm{inst}}=p_{\mathrm{inst}}-p_d$$&lt;/span&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="1237" y="1562" width="240" height="50" as="geometry" />
+          <mxGeometry x="375" y="1612" width="240" height="50" as="geometry" />
         </mxCell>
         <mxCell id="AiWuntbHeb1PAs3292f5-204" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 30px;&quot;&gt;$$e_{\mathrm{inst}}=p_{\mathrm{inst}}-p_d$$&lt;/span&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="3140" y="2030" width="240" height="50" as="geometry" />
