@@ -608,7 +608,7 @@
           <mxGeometry x="2517" y="907" width="21" height="11" as="geometry" />
         </mxCell>
         <mxCell id="AiWuntbHeb1PAs3292f5-78" value="&lt;font style=&quot;font-size: 30px;&quot; face=&quot;Times New Roman&quot;&gt;$$\zeta_1$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" vertex="1" parent="1">
-          <mxGeometry x="2521.5" y="994" width="1" height="7" as="geometry" />
+          <mxGeometry x="1160" y="1091" width="32.5" height="24" as="geometry" />
         </mxCell>
         <mxCell id="AiWuntbHeb1PAs3292f5-81" value="&lt;font style=&quot;font-size: 30px;&quot; face=&quot;Times New Roman&quot;&gt;$$\bar{\epsilon}_1=\epsilon_1-\zeta_1$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=15;" vertex="1" parent="1">
           <mxGeometry x="1251.5" y="1140" width="187" height="25" as="geometry" />
