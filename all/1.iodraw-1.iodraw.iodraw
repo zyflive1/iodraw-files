@@ -858,7 +858,7 @@
           <mxGeometry x="280" y="1365" width="550" height="105" as="geometry" />
         </mxCell>
         <mxCell id="AiWuntbHeb1PAs3292f5-182" value="&lt;font style=&quot;font-size: 30px;&quot; face=&quot;Times New Roman&quot;&gt;$$X_{\mathrm{inst}}=(p_{\mathrm{inst}},v_{\mathrm{inst}},q_{\mathrm{inst}},\Omega_{\mathrm{inst}})$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="933.94" y="1420" width="295" height="50" as="geometry" />
+          <mxGeometry x="362.5" y="1463" width="386.06" height="50" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
