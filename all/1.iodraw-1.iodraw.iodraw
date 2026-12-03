@@ -725,7 +725,7 @@
           <mxGeometry x="332.5" y="1016.5" width="210" height="50" as="geometry" />
         </mxCell>
         <mxCell id="AiWuntbHeb1PAs3292f5-186" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1450" y="1654" width="430" height="236" as="geometry" />
+          <mxGeometry x="1450" y="1654" width="430" height="306" as="geometry" />
         </mxCell>
         <mxCell id="AiWuntbHeb1PAs3292f5-187" value="&lt;div style=&quot;&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 35px;&quot;&gt;Corrected feedback&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="1507" y="1669" width="285" height="51" as="geometry" />
@@ -775,8 +775,8 @@
         <mxCell id="AiWuntbHeb1PAs3292f5-203" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 30px;&quot;&gt;$$e_{\mathrm{inst}}=p_{\mathrm{inst}}-p_d$$&lt;/span&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="397" y="1595" width="240" height="50" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-204" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 30px;&quot;&gt;$$e_{\mathrm{inst}}=p_{\mathrm{inst}}-p_d$$&lt;/span&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="950" y="2180" width="240" height="50" as="geometry" />
+        <mxCell id="AiWuntbHeb1PAs3292f5-204" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 30px;&quot;&gt;$$q=q_{\mathrm{inst}}\otimes q_f^{-1}$$&lt;/span&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="950" y="2180" width="220" height="50" as="geometry" />
         </mxCell>
         <mxCell id="AiWuntbHeb1PAs3292f5-205" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 30px;&quot;&gt;$$v=v_{\mathrm{inst}}-\frac{\mathrm{d}C(\xi_f)}{\mathrm{d}t}$$&lt;/span&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="1540" y="1790" width="240" height="70" as="geometry" />
