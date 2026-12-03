@@ -494,7 +494,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="IfgVCbRXJ3AtTWmTv2Kv-17" value="&lt;div dir=&quot;ltr&quot; style=&quot;&quot;&gt;&lt;code style=&quot;&quot;&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 35px;&quot;&gt;Constraint Reconstruction&lt;/font&gt;&lt;/code&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=15;fontFamily=Times New Roman;" parent="1" vertex="1">
-          <mxGeometry x="325.5" y="590" width="404.5" height="40" as="geometry" />
+          <mxGeometry x="258.69" y="680" width="404.5" height="40" as="geometry" />
         </mxCell>
         <mxCell id="IfgVCbRXJ3AtTWmTv2Kv-18" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 30px;&quot;&gt;$$\epsilon_1$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
           <mxGeometry x="1198.94" y="520" width="30" height="30" as="geometry" />
@@ -550,7 +550,7 @@
           <mxGeometry x="2336" y="128.5" width="560" height="270" as="geometry" />
         </mxCell>
         <mxCell id="AiWuntbHeb1PAs3292f5-48" value="&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;&lt;b&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 35px;&quot;&gt;Position-Loop Controller&lt;/font&gt;&lt;/b&gt;&lt;/code&gt;&lt;/pre&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="927" y="610" width="447" height="60" as="geometry" />
+          <mxGeometry x="940" y="660" width="447" height="60" as="geometry" />
         </mxCell>
         <mxCell id="AiWuntbHeb1PAs3292f5-49" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 30px;&quot;&gt;$$\alpha_1$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="836.1200000000001" y="969" width="37.75" height="38" as="geometry" />
