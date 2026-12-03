@@ -890,8 +890,8 @@
         <mxCell id="AiWuntbHeb1PAs3292f5-192" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="2022.25" y="1350" width="299" height="180" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-193" value="&lt;div style=&quot;font-size: 35px;&quot;&gt;&lt;div&gt;Coordinate&lt;/div&gt;&lt;div&gt;compensation&lt;/div&gt;&lt;div&gt;Physical mean request&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="2020" y="1360" width="303.5" height="105" as="geometry" />
+        <mxCell id="AiWuntbHeb1PAs3292f5-193" value="&lt;div style=&quot;font-size: 35px;&quot;&gt;&lt;div&gt;&lt;font face=&quot;Times New Roman&quot;&gt;Coordinate&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;oAv6bjxaq6QkO1gKDm_Y&quot;&gt;compensation&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;oAv6bjxaq6QkO1gKDm_Y&quot;&gt;Physical mean request&lt;/font&gt;&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="2020" y="1360" width="380" height="105" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
