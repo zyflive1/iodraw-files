@@ -936,8 +936,8 @@
         <mxCell id="AiWuntbHeb1PAs3292f5-245" value="&lt;pre dir=&quot;ltr&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 35px;&quot;&gt;&lt;b style=&quot;font-size: 40px;&quot;&gt;Force-Attitude Controller&lt;/b&gt;&lt;/span&gt;&lt;/font&gt;&lt;/pre&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="1931.5" y="680" width="447" height="40" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-246" value="&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;&lt;b&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 40px;&quot;&gt;Position-Loop Controller&lt;/font&gt;&lt;/b&gt;&lt;/code&gt;&lt;/pre&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="1960" y="1950" width="447" height="40" as="geometry" />
+        <mxCell id="AiWuntbHeb1PAs3292f5-246" value="&lt;pre dir=&quot;ltr&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 40px;&quot;&gt;&lt;b&gt;Physical Realization&lt;/b&gt;&lt;/span&gt;&lt;/font&gt;&lt;/pre&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="1760" y="1614" width="447" height="40" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
