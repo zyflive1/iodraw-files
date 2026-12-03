@@ -1,6 +1,6 @@
 <mxfile host="www.iodraw.com" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0" version="24.7.17">
   <diagram name="第 1 页" id="_si_izVG1iBQ94a35ftU">
-    <mxGraphModel dx="2609" dy="1804" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2336" pageHeight="1654" math="1" shadow="0">
+    <mxGraphModel dx="3487" dy="2287" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2336" pageHeight="1654" math="1" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -734,13 +734,13 @@
           <mxGeometry x="459" y="1619" width="240" height="50" as="geometry" />
         </mxCell>
         <mxCell id="AiWuntbHeb1PAs3292f5-189" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1306" y="1272" width="299" height="180" as="geometry" />
+          <mxGeometry x="1303" y="1272" width="299" height="180" as="geometry" />
         </mxCell>
         <mxCell id="AiWuntbHeb1PAs3292f5-190" value="&lt;div style=&quot;font-size: 35px;&quot;&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;Sampled allocation&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;font-size: 35px;&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;and command hold&lt;/font&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="1303.75" y="1282" width="303.5" height="105" as="geometry" />
+          <mxGeometry x="1300.75" y="1282" width="303.5" height="105" as="geometry" />
         </mxCell>
         <mxCell id="AiWuntbHeb1PAs3292f5-191" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 30px;&quot;&gt;$$h_c=\frac{1}{1680}\,\mathrm{s}$$&lt;/span&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="1347.97" y="1385" width="217.03" height="50" as="geometry" />
+          <mxGeometry x="1344.97" y="1385" width="217.03" height="50" as="geometry" />
         </mxCell>
         <mxCell id="AiWuntbHeb1PAs3292f5-192" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="1850" y="1278" width="380" height="180" as="geometry" />
