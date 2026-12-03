@@ -681,11 +681,8 @@
         <mxCell id="AiWuntbHeb1PAs3292f5-84" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="1220" y="780" width="270" height="153" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-85" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;$$\alpha_1$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="1265" y="906" width="30" height="10" as="geometry" />
-        </mxCell>
         <mxCell id="AiWuntbHeb1PAs3292f5-86" value="&lt;div style=&quot;font-size: 35px;&quot;&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 35px;&quot;&gt;Virtual Velocity&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;font-size: 35px;&quot;&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 35px;&quot;&gt;Control Law&lt;/font&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="1120" y="570" width="260" height="90" as="geometry" />
+          <mxGeometry x="1225" y="790" width="260" height="90" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
