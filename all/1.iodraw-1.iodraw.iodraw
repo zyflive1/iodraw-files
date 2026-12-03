@@ -881,7 +881,7 @@
         <mxCell id="AiWuntbHeb1PAs3292f5-189" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="1471" y="1350" width="580" height="180" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-190" value="&lt;div style=&quot;font-size: 35px;&quot;&gt;&lt;font style=&quot;font-size: 35px;&quot; face=&quot;Times New Roman&quot;&gt;Wing&lt;/font&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-190" value="&lt;div style=&quot;font-size: 35px;&quot;&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;Sampled allocation&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;font-size: 35px;&quot;&gt;&lt;font face=&quot;oqZLyWWQ_1I5w3B0wg99&quot;&gt;and command hold&lt;/font&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="1481" y="1365" width="550" height="105" as="geometry" />
         </mxCell>
         <mxCell id="AiWuntbHeb1PAs3292f5-191" value="&lt;font style=&quot;font-size: 30px;&quot; face=&quot;Times New Roman&quot;&gt;$$X_{\mathrm{inst}}=(p_{\mathrm{inst}},v_{\mathrm{inst}},q_{\mathrm{inst}},\Omega_{\mathrm{inst}})$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
