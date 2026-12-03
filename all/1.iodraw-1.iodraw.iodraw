@@ -506,7 +506,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="IfgVCbRXJ3AtTWmTv2Kv-17" value="&lt;div dir=&quot;ltr&quot; style=&quot;&quot;&gt;&lt;code style=&quot;&quot;&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 40px;&quot;&gt;Constraint Reconstruction&lt;/font&gt;&lt;/code&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=15;fontFamily=Times New Roman;" parent="1" vertex="1">
-          <mxGeometry x="258.69" y="680" width="404.5" height="40" as="geometry" />
+          <mxGeometry x="219.75" y="680" width="461.31" height="40" as="geometry" />
         </mxCell>
         <mxCell id="IfgVCbRXJ3AtTWmTv2Kv-18" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 30px;&quot;&gt;$$\epsilon_1$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
           <mxGeometry x="1198.94" y="520" width="30" height="30" as="geometry" />
