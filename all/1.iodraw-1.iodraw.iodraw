@@ -748,8 +748,8 @@
         <mxCell id="AiWuntbHeb1PAs3292f5-192" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="1950" y="1350" width="340" height="180" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-193" value="&lt;div style=&quot;font-size: 35px;&quot;&gt;&lt;div&gt;&lt;font face=&quot;Times New Roman&quot;&gt;Coordinate&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;Times New Roman&quot;&gt;compensation&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;Times New Roman&quot;&gt;Physical mean request&lt;/font&gt;&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="1962" y="1365" width="320" height="105" as="geometry" />
+        <mxCell id="AiWuntbHeb1PAs3292f5-193" value="&lt;div style=&quot;font-size: 35px;&quot;&gt;&lt;div&gt;&lt;font face=&quot;Times New Roman&quot;&gt;Coordinate&amp;nbsp;&lt;/font&gt;&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; background-color: initial;&quot;&gt;compensation&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;Times New Roman&quot;&gt;Physical mean request&lt;/font&gt;&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="1962" y="1365" width="348" height="105" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
