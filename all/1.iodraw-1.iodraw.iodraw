@@ -469,7 +469,7 @@
           <mxGeometry x="228.95" y="936" width="452.11" height="77" as="geometry" />
         </mxCell>
         <mxCell id="IfgVCbRXJ3AtTWmTv2Kv-12" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 30px;&quot;&gt;$$\epsilon_{1,j}=\operatorname{artanh}\left(\frac{e_{1,j}}{\rho_j}\right)$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
-          <mxGeometry x="311.5" y="1088.5" width="287" height="55" as="geometry" />
+          <mxGeometry x="311.5" y="1080.5" width="287" height="55" as="geometry" />
         </mxCell>
         <mxCell id="IfgVCbRXJ3AtTWmTv2Kv-13" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 30px;&quot;&gt;$$\left\{k_i,t_{d,i},t_{c,i}\right\},\ \bar{\delta}_f$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
           <mxGeometry x="325.5" y="839" width="259" height="50" as="geometry" />
