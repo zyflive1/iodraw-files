@@ -733,8 +733,8 @@
         <mxCell id="AiWuntbHeb1PAs3292f5-187" value="&lt;div style=&quot;&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 35px;&quot;&gt;Corrected feedback&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="1535" y="1669" width="370" height="71" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-188" value="&lt;div&gt;&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 30px;&quot;&gt;$$\begin{aligned}&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 30px;&quot;&gt;p&amp;amp;=p_{\mathrm{inst}}-C(\xi_f),&amp;amp;&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 30px;&quot;&gt;v&amp;amp;=v_{\mathrm{inst}}-\frac{\mathrm{d}}{\mathrm{d}t}C(\xi_f)\\&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 30px;&quot;&gt;q&amp;amp;=q_{\mathrm{inst}}\otimes q_f^{-1},&amp;amp;&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 30px;&quot;&gt;\Omega&amp;amp;=R_f(\Omega_{\mathrm{inst}}-\Omega_f)&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 30px;&quot;&gt;\end{aligned}$$&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="2270" y="1767" width="386.06" height="50" as="geometry" />
+        <mxCell id="AiWuntbHeb1PAs3292f5-188" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 30px;&quot;&gt;$$e_{\mathrm{inst}}=p_{\mathrm{inst}}-p_d$$&lt;/span&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="2270" y="1767" width="240" height="50" as="geometry" />
         </mxCell>
         <mxCell id="AiWuntbHeb1PAs3292f5-189" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="1471" y="1350" width="299" height="180" as="geometry" />
@@ -768,6 +768,9 @@
         </mxCell>
         <mxCell id="AiWuntbHeb1PAs3292f5-200" value="&lt;div style=&quot;&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 35px;&quot;&gt;Physical constraint check&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="405" y="1545" width="370" height="71" as="geometry" />
+        </mxCell>
+        <mxCell id="AiWuntbHeb1PAs3292f5-201" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 30px;&quot;&gt;$$e_{\mathrm{inst}}=p_{\mathrm{inst}}-p_d$$&lt;/span&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="1150" y="1900" width="240" height="50" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
