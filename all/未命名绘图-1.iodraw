@@ -528,7 +528,7 @@
         <mxCell id="IfgVCbRXJ3AtTWmTv2Kv-8" value="&lt;font style=&quot;font-size: 35px;&quot;&gt;Previewed Recursive&lt;br&gt;Boundary Reconstruction&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Times New Roman;" vertex="1" parent="1">
           <mxGeometry x="255" y="752" width="400" height="90" as="geometry" />
         </mxCell>
-        <mxCell id="IfgVCbRXJ3AtTWmTv2Kv-9" value="&lt;span style=&quot;color: rgb(17, 17, 17); font-size: 29px;&quot;&gt;Position-error transformation&lt;/span&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Times New Roman;" vertex="1" parent="1">
+        <mxCell id="IfgVCbRXJ3AtTWmTv2Kv-9" value="&lt;span style=&quot;color: rgb(17, 17, 17);&quot;&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;Position-error transformation&lt;/font&gt;&lt;/span&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Times New Roman;" vertex="1" parent="1">
           <mxGeometry x="346.57" y="900" width="303.43" height="77" as="geometry" />
         </mxCell>
         <mxCell id="IfgVCbRXJ3AtTWmTv2Kv-10" value="" style="endArrow=classic;html=1;rounded=0;fontStyle=1" edge="1" parent="1">
