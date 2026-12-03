@@ -654,8 +654,8 @@
         </mxCell>
         <mxCell id="AiWuntbHeb1PAs3292f5-102" value="" style="endArrow=classic;html=1;rounded=0;fontStyle=1" edge="1" parent="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="1300" y="740" as="sourcePoint" />
-            <mxPoint x="1330" y="740" as="targetPoint" />
+            <mxPoint x="1184" y="1030.69" as="sourcePoint" />
+            <mxPoint x="1244" y="1030.69" as="targetPoint" />
           </mxGeometry>
         </mxCell>
       </root>
