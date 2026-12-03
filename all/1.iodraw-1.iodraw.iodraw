@@ -918,8 +918,11 @@
         <mxCell id="AiWuntbHeb1PAs3292f5-238" value="&lt;font style=&quot;font-size: 30px;&quot;&gt;$$F_{B,d}$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="1940" y="1066.5" width="62" height="35.5" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-239" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 30px;&quot;&gt;$$\Omega_r$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="2460" y="1140" width="40" height="31" as="geometry" />
+        <mxCell id="AiWuntbHeb1PAs3292f5-239" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 30px;&quot;&gt;$$\Omega$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="2450" y="1140" width="40" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="AiWuntbHeb1PAs3292f5-240" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 30px;&quot;&gt;$$\Omega_r$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="2240" y="1150" width="40" height="31" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
