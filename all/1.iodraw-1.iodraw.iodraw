@@ -835,10 +835,13 @@
         <mxCell id="AiWuntbHeb1PAs3292f5-220" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 30px;&quot;&gt;$$p_{\mathrm{inst}}$$&lt;/span&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="381" y="1479" width="50" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-221" value="" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+        <mxCell id="AiWuntbHeb1PAs3292f5-222" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="570" y="1580" as="sourcePoint" />
-            <mxPoint x="620" y="1530" as="targetPoint" />
+            <mxPoint x="500" y="1502" as="sourcePoint" />
+            <mxPoint x="550" y="1452" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="720" y="1502" />
+            </Array>
           </mxGeometry>
         </mxCell>
       </root>
