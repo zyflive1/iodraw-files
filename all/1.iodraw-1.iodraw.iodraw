@@ -749,16 +749,16 @@
           <mxGeometry x="1665" y="1306" width="338" height="105" as="geometry" />
         </mxCell>
         <mxCell id="AiWuntbHeb1PAs3292f5-195" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="2350" y="1277" width="380" height="240" as="geometry" />
+          <mxGeometry x="2110" y="1260" width="380" height="240" as="geometry" />
         </mxCell>
         <mxCell id="AiWuntbHeb1PAs3292f5-196" value="&lt;div style=&quot;&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 35px;&quot;&gt;Virtual wrench assembly&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="2320" y="1292" width="450" height="75" as="geometry" />
+          <mxGeometry x="2080" y="1275" width="450" height="75" as="geometry" />
         </mxCell>
         <mxCell id="AiWuntbHeb1PAs3292f5-197" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 30px;&quot;&gt;$$F_{B,d}=[F_{x,d},0,F_{z,d}]^T$$&lt;/span&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="2385" y="1380" width="320" height="37" as="geometry" />
+          <mxGeometry x="2145" y="1363" width="320" height="37" as="geometry" />
         </mxCell>
         <mxCell id="AiWuntbHeb1PAs3292f5-198" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 30px;&quot;&gt;$$w_d=[F_{B,d}^T,\tau_d^T]^T\in\mathbb{R}^6$$&lt;/span&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="2395" y="1457" width="300" height="37" as="geometry" />
+          <mxGeometry x="2155" y="1440" width="300" height="37" as="geometry" />
         </mxCell>
         <mxCell id="AiWuntbHeb1PAs3292f5-199" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="320" y="1530" width="390" height="180" as="geometry" />
@@ -818,6 +818,12 @@
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="1641" y="1361.88" as="sourcePoint" />
             <mxPoint x="1621" y="1361.88" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AiWuntbHeb1PAs3292f5-218" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1770" y="1500" as="sourcePoint" />
+            <mxPoint x="1820" y="1450" as="targetPoint" />
           </mxGeometry>
         </mxCell>
       </root>
