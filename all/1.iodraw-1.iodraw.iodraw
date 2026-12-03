@@ -1,6 +1,6 @@
 <mxfile host="www.iodraw.com" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0" version="24.7.17">
   <diagram name="第 1 页" id="_si_izVG1iBQ94a35ftU">
-    <mxGraphModel dx="3972" dy="2554" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2336" pageHeight="1654" math="1" shadow="0">
+    <mxGraphModel dx="3133" dy="2092" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2336" pageHeight="1654" math="1" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -749,16 +749,16 @@
           <mxGeometry x="1665" y="1306" width="338" height="105" as="geometry" />
         </mxCell>
         <mxCell id="AiWuntbHeb1PAs3292f5-195" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="2110" y="1260" width="380" height="240" as="geometry" />
+          <mxGeometry x="2061" y="1250" width="380" height="240" as="geometry" />
         </mxCell>
         <mxCell id="AiWuntbHeb1PAs3292f5-196" value="&lt;div style=&quot;&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 35px;&quot;&gt;Virtual wrench assembly&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="2080" y="1275" width="450" height="75" as="geometry" />
+          <mxGeometry x="2030" y="1265" width="450" height="75" as="geometry" />
         </mxCell>
         <mxCell id="AiWuntbHeb1PAs3292f5-197" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 30px;&quot;&gt;$$F_{B,d}=[F_{x,d},0,F_{z,d}]^T$$&lt;/span&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="2145" y="1363" width="320" height="37" as="geometry" />
+          <mxGeometry x="2096" y="1353" width="320" height="37" as="geometry" />
         </mxCell>
         <mxCell id="AiWuntbHeb1PAs3292f5-198" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 30px;&quot;&gt;$$w_d=[F_{B,d}^T,\tau_d^T]^T\in\mathbb{R}^6$$&lt;/span&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="2155" y="1440" width="300" height="37" as="geometry" />
+          <mxGeometry x="2106" y="1430" width="300" height="37" as="geometry" />
         </mxCell>
         <mxCell id="AiWuntbHeb1PAs3292f5-199" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="320" y="1530" width="390" height="180" as="geometry" />
