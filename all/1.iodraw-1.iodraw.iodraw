@@ -854,6 +854,9 @@
         <mxCell id="AiWuntbHeb1PAs3292f5-179" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="251.06" y="1350" width="430" height="160" as="geometry" />
         </mxCell>
+        <mxCell id="AiWuntbHeb1PAs3292f5-180" value="&lt;div&gt;Wingbeat-resolved physical plant&lt;/div&gt;&lt;div&gt;Instantaneous aerodynamic loads&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="410" y="1400" width="60" height="30" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
