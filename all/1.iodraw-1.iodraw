@@ -549,7 +549,7 @@
             <mxPoint x="850.33" y="901.5" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="IfgVCbRXJ3AtTWmTv2Kv-15" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;$$K_s,\quad \rho$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+        <mxCell id="IfgVCbRXJ3AtTWmTv2Kv-15" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 35px;&quot;&gt;$$K_s,\quad \rho$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
           <mxGeometry x="730" y="812" width="60" height="30" as="geometry" />
         </mxCell>
         <mxCell id="IfgVCbRXJ3AtTWmTv2Kv-16" value="" style="endArrow=classic;html=1;rounded=0;fontStyle=1" parent="1" edge="1">
