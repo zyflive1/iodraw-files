@@ -578,8 +578,11 @@
         </mxCell>
         <mxCell id="AiWuntbHeb1PAs3292f5-7" value="" style="endArrow=classic;html=1;rounded=0;fontStyle=1" edge="1" parent="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="120" y="1270" as="sourcePoint" />
-            <mxPoint x="157.25" y="1270" as="targetPoint" />
+            <mxPoint x="180" y="1280" as="sourcePoint" />
+            <mxPoint x="120" y="1220" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="120" y="1280" />
+            </Array>
           </mxGeometry>
         </mxCell>
       </root>
