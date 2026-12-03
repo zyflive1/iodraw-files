@@ -546,11 +546,11 @@
         <mxCell id="AiWuntbHeb1PAs3292f5-58" value="" style="endArrow=classic;html=1;rounded=0;fontStyle=1" edge="1" parent="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="1299" y="937.77" as="sourcePoint" />
-            <mxPoint x="1328" y="937.77" as="targetPoint" />
+            <mxPoint x="1340" y="938" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="AiWuntbHeb1PAs3292f5-59" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 30px;&quot;&gt;$$\alpha_{1c}$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="1310" y="839" width="43" height="30" as="geometry" />
+          <mxGeometry x="1299" y="897.5" width="43" height="30" as="geometry" />
         </mxCell>
         <mxCell id="AiWuntbHeb1PAs3292f5-60" value="" style="endArrow=classic;html=1;rounded=0;fontStyle=1" edge="1" parent="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
