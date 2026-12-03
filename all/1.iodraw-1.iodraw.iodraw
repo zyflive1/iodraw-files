@@ -486,10 +486,10 @@
         <mxCell id="IfgVCbRXJ3AtTWmTv2Kv-16" value="" style="endArrow=classic;html=1;rounded=0;fontStyle=1" parent="1" edge="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="1810" y="1100" as="sourcePoint" />
-            <mxPoint x="1900" y="1190" as="targetPoint" />
+            <mxPoint x="1890" y="1200" as="targetPoint" />
             <Array as="points">
               <mxPoint x="1810" y="1140" />
-              <mxPoint x="1890" y="1130" />
+              <mxPoint x="1890" y="1140" />
             </Array>
           </mxGeometry>
         </mxCell>
