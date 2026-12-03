@@ -1,11 +1,11 @@
 <mxfile host="www.iodraw.com" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0" version="24.7.17">
   <diagram name="第 1 页" id="_si_izVG1iBQ94a35ftU">
-    <mxGraphModel dx="4279" dy="2723" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2336" pageHeight="1654" math="1" shadow="0">
+    <mxGraphModel dx="4727" dy="2969" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2336" pageHeight="1654" math="1" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="AiWuntbHeb1PAs3292f5-141" value="&amp;nbsp;&amp;nbsp;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
-          <mxGeometry x="2750" y="752" width="660" height="418.5" as="geometry" />
+          <mxGeometry x="655" y="1619" width="660" height="418.5" as="geometry" />
         </mxCell>
         <mxCell id="AiWuntbHeb1PAs3292f5-244" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;shadow=1;" vertex="1" parent="1">
           <mxGeometry x="1656" y="670" width="964" height="580" as="geometry" />
@@ -803,9 +803,6 @@
             <mxPoint x="850" y="1380" as="sourcePoint" />
             <mxPoint x="820" y="1380" as="targetPoint" />
           </mxGeometry>
-        </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-211" value="$$d_F,d_\tau$$&lt;br&gt;$$u_a$$&lt;br&gt;$$u_{\mathrm{cmd}}$$&lt;br&gt;$$w_d$$&lt;br&gt;$$Z$$&lt;br&gt;&amp;nbsp;&lt;br&gt;$$p_{\mathrm{inst}}$$" style="text;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="819" y="1840" width="160" height="120" as="geometry" />
         </mxCell>
         <mxCell id="AiWuntbHeb1PAs3292f5-212" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 30px;&quot;&gt;$$u_{\mathrm{cmd}}$$&lt;/span&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="1269" y="1337" width="50" height="30" as="geometry" />
