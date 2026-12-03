@@ -721,9 +721,6 @@
         <mxCell id="AiWuntbHeb1PAs3292f5-183" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="935" y="1291" width="410" height="152" as="geometry" />
         </mxCell>
-        <mxCell id="AiWuntbHeb1PAs3292f5-184" value="&lt;div style=&quot;font-size: 35px;&quot;&gt;&lt;div&gt;&lt;font face=&quot;Times New Roman&quot;&gt;&amp;nbsp;&lt;/font&gt;&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="941.25" y="1312.5" width="397.5" height="109" as="geometry" />
-        </mxCell>
         <mxCell id="AiWuntbHeb1PAs3292f5-185" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 30px;&quot;&gt;$$e_1=p-p_d$$&lt;/span&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="332.5" y="1016.5" width="210" height="50" as="geometry" />
         </mxCell>
@@ -776,13 +773,16 @@
           <mxGeometry x="3040" y="1710" width="240" height="50" as="geometry" />
         </mxCell>
         <mxCell id="AiWuntbHeb1PAs3292f5-203" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 30px;&quot;&gt;$$e_{\mathrm{inst}}=p_{\mathrm{inst}}-p_d$$&lt;/span&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="375" y="1612" width="240" height="50" as="geometry" />
+          <mxGeometry x="397" y="1595" width="240" height="50" as="geometry" />
         </mxCell>
         <mxCell id="AiWuntbHeb1PAs3292f5-204" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 30px;&quot;&gt;$$e_{\mathrm{inst}}=p_{\mathrm{inst}}-p_d$$&lt;/span&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="3140" y="2030" width="240" height="50" as="geometry" />
         </mxCell>
         <mxCell id="AiWuntbHeb1PAs3292f5-205" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 30px;&quot;&gt;$$e_{\mathrm{inst}}=p_{\mathrm{inst}}-p_d$$&lt;/span&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="3350" y="1860" width="240" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="AiWuntbHeb1PAs3292f5-206" value="Text" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="1620" y="1480" width="60" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
