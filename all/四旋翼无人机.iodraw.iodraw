@@ -97,7 +97,7 @@
         <mxCell id="E6Er-pTtHWPfn0dV3nT9-22" value="" style="shape=waypoint;sketch=0;fillStyle=solid;size=6;pointerEvents=1;points=[];fillColor=none;resizable=0;rotatable=0;perimeter=centerPerimeter;snapToPoint=1;" vertex="1" parent="1">
           <mxGeometry x="450" y="660.4615242270663" width="20" height="20" as="geometry" />
         </mxCell>
-        <mxCell id="E6Er-pTtHWPfn0dV3nT9-23" value="$$\mathcal{I}$$" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+        <mxCell id="E6Er-pTtHWPfn0dV3nT9-23" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;$$\mathcal{I}$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="460" y="680.4615242270663" width="20" height="10" as="geometry" />
         </mxCell>
         <mxCell id="E6Er-pTtHWPfn0dV3nT9-24" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;$$\mathcal{B}$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
@@ -106,10 +106,10 @@
         <mxCell id="E6Er-pTtHWPfn0dV3nT9-25" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;$$X_{\mathcal{I}}$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="380" y="690.4615242270663" width="20" height="20" as="geometry" />
         </mxCell>
-        <mxCell id="E6Er-pTtHWPfn0dV3nT9-26" value="$$Y_{\mathcal{I}}$$" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+        <mxCell id="E6Er-pTtHWPfn0dV3nT9-26" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;$$Y_{\mathcal{I}}$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="560" y="650.4615242270663" width="20" height="20" as="geometry" />
         </mxCell>
-        <mxCell id="E6Er-pTtHWPfn0dV3nT9-27" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;$$Z_{\mathcal{I}}$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+        <mxCell id="E6Er-pTtHWPfn0dV3nT9-27" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;$$Z_{\mathcal{I}}$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="470" y="559.4615242270663" width="10" height="20" as="geometry" />
         </mxCell>
         <mxCell id="E6Er-pTtHWPfn0dV3nT9-28" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;$$X_{\mathcal{B}}$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
