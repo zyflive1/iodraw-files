@@ -118,7 +118,7 @@
         <mxCell id="E6Er-pTtHWPfn0dV3nT9-29" value="$$Y_{\mathcal{B}}$$" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="752.15" y="585.4615242270663" width="18" height="9" as="geometry" />
         </mxCell>
-        <mxCell id="E6Er-pTtHWPfn0dV3nT9-30" value="$$Z_{\mathcal{B}}$$" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+        <mxCell id="E6Er-pTtHWPfn0dV3nT9-30" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;$$Z_{\mathcal{B}}$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="708.15" y="467.4615242270663" width="20" height="4" as="geometry" />
         </mxCell>
         <mxCell id="E6Er-pTtHWPfn0dV3nT9-31" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;$$p_{\mathrm{inst}}$$&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
